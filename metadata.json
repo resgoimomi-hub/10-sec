@@ -1,0 +1,6 @@
+{
+  "name": "Goimomi Holidays – The 10 Second Challenge",
+  "description": "Test your precision timing skills with Goimomi Holidays. Stop the live stopwatch as close to 10.000 seconds as possible.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
